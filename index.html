@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Projeto Bootstrap</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+    
+.banner{
+    height:400px;
+    object-fit:cover;
+}
+
+.produto-img{
+    height:200px;
+    object-fit:contain;
+}
+
+.propaganda-img{
+    width:100%;
+    margin-bottom:15px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="container">
+
+    <!-- 1° linha → 2 colunas -->
+    <div class="row align-items-center py-3">
+
+        <div class="logo">
+            <img src="img/logo.png" alt="" width="60" height="60">
+        </div>
+
+        <div class="col-md-6 col-12 text-md-end">
+            <a href="#" class="me-2">Home</a>
+            <a href="#" class="me-2">Link</a>
+            <a href="#" class="me-2">Link</a>
+            <a href="#">Contato</a>
+        </div>
+
+    </div>
+
+
+    <!-- 2° linha → 3 colunas (mobile vira 2) -->
+    <div class="row align-items-center pb-3">
+
+        <!-- pesquisa -->
+        <div class="col-md-4 col-6">
+            <div class="input-group">
+                <input type="text" class="form-control" placeholder="Pesquisar">
+                <button class="btn btn-success">Pesquisar</button>
+            </div>
+        </div>
+
+        <!-- redes sociais -->
+        <div class="col-md-4 col-6 text-center">
+            <img src="img/insta novo.png" width="50" height="50">
+            <img src="img/link novo.avif" width="50" height="50">
+            <img src="img/twitter.webp" width="50" height="50">
+            <img src="img/whatsapp-logo-icon-free-png.webp" width="50" height="50">
+        </div>
+
+        <!-- login -->
+        <div class="col-md-4 col-12 mt-2 mt-md-0">
+            <input class="form-control mb-1" placeholder="Email">
+            <input class="form-control mb-1" placeholder="Senha">
+            <button class="btn btn-primary w-150">Enviar</button>
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- MAIN -->
+<main class="container">
+
+    <!-- 1° linha → Carousel -->
+    <div class="row">
+        <div class="col-12">
+
+            <div id="carouselExample" class="carousel slide">
+
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+                        <img src="img/banner.jpg" class="d-block w-100 banner">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/banner 2.jpg" class="d-block w-100 banner">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/banne 3.jpg" class="d-block w-100 banner">
+                    </div>
+
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- 2° linha → 2 colunas -->
+    <div class="row mt-4">
+
+        <!-- coluna produtos -->
+        <div class="col-md-8">
+
+            <!-- 1 linha duas colunas → cards -->
+            <div class="row">
+
+                <div class="col-md-6 mb-3">
+                    <div class="card">
+
+                        <img src="img/roupa 1.webp" class="card-img-top produto-img">
+
+                        <div class="card-body">
+                            <h5 class="card-title">blusa assimétrica ombro único em poliamida
+
+</h5>
+                            <p class="card-text">
+                            blusa com recorte assimétrico e ombro único, em malha de poliamida, aquela malha gostosa com toque "geladinho" que deixa o look lindo e confortável!
+
+
+                            </p>
+                            <button class="btn btn-primary">
+                                Visualizar
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <div class="col-md-6 mb-3">
+                    <div class="card">
+
+                        <img src="img/roupa 2.webp" class="card-img-top produto-img">
+
+                        <div class="card-body">
+                            <h5 class="card-title">blusa frente única poliamida
+</h5>
+                            <p class="card-text">
+                                blusa frente única, com decote em v. em malha de poliamida, tendo elasticidade e toque super macio
+                            </p>
+                            <button class="btn btn-primary" color: pink
+                        >
+                                Visualizar
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="col-md-4">
+
+            <img src="img/produto.jpg" class="propaganda-img">
+            <img src="img/pro 2.jpg" class="propaganda-img">
+
+        </div>
+
+    </div>
+
+</main>
+
+
+<footer class="container mt-5 py-4">
+
+<div class="row">
+    
+
+<div class="col-md-6">
+email:
+<br>
+anabeatrizsantana039@gmail.com
+<br>
+Endereço:
+av Sousa Ribeiro
+<br>
+Telefone:
+11-98975765
+</div>
+
+
+
+<div class="col-md-6 text-end">
+  <img src="img/logo.png" alt="" width="60" height="60">
+
+</div>
+
+ <div class="row pb-3">
+
+        <div class="col-12 text-center">
+
+            <img src="img/insta novo.png" width="50" height="50" class="me-2">
+            <img src="img/link novo.avif" width="50" height="50" class="me-2">
+            <img src="img/twitter.webp" width="50" height="50" class="me-2">
+            <img src="img/whatsapp-logo-icon-free-png.webp" width="50" height="50">
+
+        </div>
+
+</div>
+
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
